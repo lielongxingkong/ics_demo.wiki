@@ -6,6 +6,7 @@
 + json convertion(json/jsonpickle)
 
 ### Business Layer
++ Core Logic
 
 ### DAO Layer
 + Data Persistent(SQLObject)
